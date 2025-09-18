@@ -53,7 +53,7 @@ export const NavigationItems: NavigationItem[] = [
             id: 'All customer',
             title: 'All Customer',
             type: 'item',
-            url: '/get-customer'
+            url: '/all-customer'
           }
         ]
        
