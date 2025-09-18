@@ -24,6 +24,10 @@ const routes: Routes = [
         loadComponent: () => import('./customer/add-customer/add-customer').then((c) => c.AddCustomer)
       },
       {
+        path : 'all-customer',
+        loadComponent:() => import('./customer/all-customers/all-customers').then((c) => c.AllCustomers)
+      },
+      {
         path: 'basic',
         loadChildren: () => import('./demo/ui-elements/ui-basic/ui-basic.module').then((m) => m.UiBasicModule)
       },
